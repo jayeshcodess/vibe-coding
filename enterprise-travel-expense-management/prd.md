@@ -157,6 +157,11 @@ The system must provide visibility into travel and expense status for stakeholde
 
 - The interface should support basic accessibility standards for enterprise users.
 
+### Technology Stack
+
+- Frontend: Full-stack JavaScript using Vue/Nuxt or React/Next for modern, scalable UI.
+- Backend: Node.js for server-side APIs and business logic.
+
 ## 10. Business Rules
 
 - Travel and expense workflows must be initiated and processed through the system rather than via email, spreadsheets, phone calls, or paper.
