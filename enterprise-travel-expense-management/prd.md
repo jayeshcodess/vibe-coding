@@ -159,7 +159,7 @@ The system must provide visibility into travel and expense status for stakeholde
 
 ### Technology Stack
 
-- Frontend: Full-stack JavaScript using Vue/Nuxt or React/Next for modern, scalable UI.
+- Frontend: Full-stack JavaScript using Vue/Nuxt for modern, scalable UI.
 - Backend: Node.js for server-side APIs and business logic.
 
 ## 10. Business Rules
